@@ -1,5 +1,34 @@
-UIDesignz provides UX/UI design services in Los Angeles and all over USA. Our UX/UI services are for startups, businesses as well as business tycoon. Our aim is to take your business or idea to the next level of existence. Our UX/UI design and development services team, located in US, guarantees you the best online results. From UX/UI design services, mobile app design, web design, front end development our aim is to provide the best services to our clients. 
-Our team consist of experienced professionals, which provides UX/UI designs in Los Angeles. Thinking out of box approach of our team make an innovative approach to the UI design tactics that will help build your brand, increase exposure, and attract customers. We evaluate client’s requirements to find the optimal strategy, voice, content, and audience to reach.
-Our UX/UI team working in California, US ensures that a program execute as expected and its interface elements are performing appropriately in all devices. This makes it easier to evaluate the app's effectiveness and user-end usability. We also check to see if the user interface (UI) is simple to use and that the app's functionality is fulfilling the user’s requirement.
-For more kindly visit our site.
-https://www.uidesignz.com/
+# UIDesignz
+
+UIDesignz is a UI/UX design and development agency in Los Angeles. Since 2019 we have designed websites, dashboards, mobile apps and AI products for startups, law firms, clinics and online shops. We design in Figma, and we can build the finished product too.
+
+## Services
+
+- Website design and development
+- Dashboard design
+- Mobile app design
+- Design systems
+- Custom web design
+- AI product design
+- Webflow development
+- Website redesign
+- Ecommerce websites
+- Law firm website design
+- Healthcare website design
+
+We build with WordPress, Webflow, Shopify, React, Next.js, PHP, Laravel and Node.js.
+
+## Selected work
+
+- [PowerMatch](https://uidesignz.com/portfolios/powermatch-startup-fundraising-dashboard-design): five fundraising tools in one dashboard, with more than 90 desktop screens
+- [TubeLetter](https://uidesignz.com/portfolios/tubeletter-ai-newsletter-app-design): an AI newsletter app with 36 screens for iOS and Android
+- [Unified Lawyers](https://uidesignz.com/portfolios/unified-lawyers-family-law-firm-website-design): a family law firm website with 12 pages and 3 reusable templates
+- [Conscientia Health](https://uidesignz.com/portfolios/conscientia-health-website-design): a healthcare website where patients choose their state and provider
+
+## Contact
+
+- Website: [uidesignz.com](https://uidesignz.com)
+- Book a call: [uidesignz.com/meeting](https://uidesignz.com/meeting)
+- Email: contact@uidesignz.com
+- Phone: +1 323 638 7889
+- Address: 3003 W Olympic Blvd Ste 205 Unit 1015, Los Angeles, CA 90006, US
